@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Monthly expenses</title>
+</head>
+<body>
+    <header>
+        <h1>Monthly Expenses</h1>
+    </header>
+    
+  <div class="main-container" onsubmit="printData()">
+
+        <div class="totalExpen" >
+            <h3>Total Expense</h3>
+            <h1 id="totalExpen">0</h1>
+        </div>
+
+        <div class="totalIncom">
+            <h3>Total Income</h3>
+            <h1 id="totalIncom">0</h1>
+        </div>
+
+        <div class="totalprofit">
+            <h3>Total Profit</h3>
+            <h1 id="totalProfit">0</h1>
+        </div>
+
+    </div>
+
+
+    <!-- FORM -->
+    <form onsubmit="Profitcalculator(); return false;">
+        
+        <label for="iteamDetail">
+            <p class="iteamDetail-p">ITEM DETAIL:</p>
+            <input type="text" id="iteamDetail">
+        </label>
+        <br><br>
+
+        <label for="totalAmount">
+            <p class="totalAmount-p">TOTAL AMOUNT:</p>
+            <input type="number" id="totalAmount">
+        </label>
+        <br><br>
+
+        <button type="submit">ADD</button>
+
+    </form>
+
+
+    <div id="lists" onclick=""></div>
+
+</body>
+<script src="app.js"></script>
+</html>
